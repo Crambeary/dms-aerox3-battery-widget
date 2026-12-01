@@ -3,6 +3,7 @@ import Quickshell.Io
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 // Aerox 3 Battery Widget for DankMaterialShell
 // Polls a SteelSeries Aerox 3 Wireless Gen 2's battery level via rivalcfg
@@ -237,7 +238,7 @@ PluginComponent {
                     spacing: Theme.spacingM
                     leftPadding: Theme.spacingS
 
-                    DankIcon {
+                    DIcon {
                         name: root.batteryIcon()
                         size: Theme.iconSizeLarge
                         color: root.batteryColor()
@@ -293,7 +294,7 @@ PluginComponent {
                         wrapMode: Text.WordWrap
                     }
 
-                    DankButton {
+                    DButton {
                         text: root.copyButtonLabel
                         iconName: "content_copy"
                         width: parent.width
@@ -310,7 +311,7 @@ PluginComponent {
                     visible: root.lastChecked !== null
                 }
 
-                DankButton {
+                DButton {
                     text: "Refresh"
                     iconName: "refresh"
                     width: parent.width
@@ -324,7 +325,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 id: chargingIndicator
                 name: "bolt"
                 size: Math.round(root.iconSize * 0.6)
@@ -333,7 +334,7 @@ PluginComponent {
                 visible: (pluginData.showChargingIndicator ?? true) && root.isCharging && root.available
             }
 
-            DankIcon {
+            DIcon {
                 id: icon
                 name: root.batteryIcon()
                 size: root.iconSize
@@ -358,7 +359,7 @@ PluginComponent {
         Column {
             spacing: 1
 
-            DankIcon {
+            DIcon {
                 id: chargingIndicator
                 name: "bolt"
                 size: Math.round(root.iconSize * 0.6)
@@ -367,7 +368,7 @@ PluginComponent {
                 visible: (pluginData.showChargingIndicator ?? true) && root.isCharging && root.available
             }
 
-            DankIcon {
+            DIcon {
                 id: icon
                 name: root.batteryIcon()
                 size: root.iconSize

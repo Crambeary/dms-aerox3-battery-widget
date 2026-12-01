@@ -3,6 +3,7 @@
   "name": "Aerox 3 Battery",
   "description": "Shows the battery level of a SteelSeries Aerox 3 Wireless Gen 2 mouse in the bar (via rivalcfg)",
   "version": "1.0.0",
+  "requires_dms": ">=2.0.0",
   "author": "Crambeary",
   "icon": "battery_std",
   "type": "widget",
